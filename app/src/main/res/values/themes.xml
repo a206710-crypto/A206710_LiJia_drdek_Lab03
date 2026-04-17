@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.A206710_lijia_lab03" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
